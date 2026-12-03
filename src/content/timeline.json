@@ -1,7 +1,23 @@
 {
-    "updatedAt":  "2026-11-26T18:18:51.0119057Z",
+    "updatedAt":  "2026-12-03T13:48:51.0339375Z",
     "root":  "02. Animation",
     "events":  [
+                   {
+                       "id":  "0186d088728e",
+                       "date":  "2026-12-03T13:43:14.6098969Z",
+                       "kind":  "added",
+                       "category":  "video",
+                       "title":  "Added Shot_23 \u0026 24_V01.mp4",
+                       "detail":  "",
+                       "path":  "06. Exports\\AfterFX Exports\\Shot_23 \u0026 24",
+                       "name":  "Shot_23 \u0026 24_V01.mp4",
+                       "key":  "06. Exports\\AfterFX Exports\\Shot_23 \u0026 24\\Shot_23 \u0026 24_V01.mp4",
+                       "by":  "Alex Gorcik",
+                       "count":  1,
+                       "size":  16741681,
+                       "saves":  1,
+                       "backfill":  false
+                   },
                    {
                        "id":  "082420dbc0af",
                        "date":  "2026-11-26T18:05:41.1406816Z",
@@ -371,22 +387,6 @@
                        "backfill":  false
                    },
                    {
-                       "id":  "2e28c8334cc7",
-                       "date":  "2026-11-23T18:18:51.7743989Z",
-                       "kind":  "deleted",
-                       "category":  "video",
-                       "title":  "Deleted Off the Scale Laser reveal.mp4",
-                       "detail":  "",
-                       "path":  "06. Exports\\AfterFX Exports",
-                       "name":  "Off the Scale Laser reveal.mp4",
-                       "key":  "06. Exports\\AfterFX Exports\\Off the Scale Laser reveal.mp4",
-                       "by":  "Alex Gorcik",
-                       "count":  1,
-                       "size":  0,
-                       "saves":  1,
-                       "backfill":  false
-                   },
-                   {
                        "id":  "f2ed441f9fbb",
                        "date":  "2026-11-23T18:18:51.7743989Z",
                        "kind":  "deleted",
@@ -412,6 +412,22 @@
                        "path":  "06. Exports\\AfterFX Exports",
                        "name":  "Welder_01.mp4",
                        "key":  "06. Exports\\AfterFX Exports\\Welder_01.mp4",
+                       "by":  "Alex Gorcik",
+                       "count":  1,
+                       "size":  0,
+                       "saves":  1,
+                       "backfill":  false
+                   },
+                   {
+                       "id":  "2e28c8334cc7",
+                       "date":  "2026-11-23T18:18:51.7743989Z",
+                       "kind":  "deleted",
+                       "category":  "video",
+                       "title":  "Deleted Off the Scale Laser reveal.mp4",
+                       "detail":  "",
+                       "path":  "06. Exports\\AfterFX Exports",
+                       "name":  "Off the Scale Laser reveal.mp4",
+                       "key":  "06. Exports\\AfterFX Exports\\Off the Scale Laser reveal.mp4",
                        "by":  "Alex Gorcik",
                        "count":  1,
                        "size":  0,
