@@ -57,6 +57,7 @@ A robot arm test is being used to prove the illusion. Room previews V01 to V05 w
 
 _The daily summary updates this section automatically. The full history is on the Timeline page._
 
+- 03/12/2026: First activity since 26/11: Alex Gorcik re-rendered the sparkler previs V05 longer (501 frames, up from 437) and exported then deleted a first Shot 23 & 24 After Effects clip; robot arm untouched, so room previews are still at V05.
 - 26/11/2026: Alex Gorcik started a Grand Hall border test scene (Iktva Grand Hall_V01_BORDER_TESTS.c4d in Event Space/Test) and saved more work on Laser Grid_V01.aep; nothing rendered, robot arm untouched, so room previews are still at V05.
 - 24/11/2026: Alex Gorcik took the sparkler previs from V02 to V03 and saved Particle Explosion_V01 and Laser Grid_V01 again, and returned to the Grand Hall master scene (first saves since 11/11) for a curved-screen footage test with 228 new plate and graded hero frames; robot arm untouched, so room previews are still at V05.
 - 23/11/2026: Alex Gorcik started the particle shots (new Particle Explosion_V01.c4d in Shot_03 & 04_Particles, plus two sparkler Redshift previs V01 clips) and a Laser Grid_V01 After Effects project; robot arm untouched, so room previews are still at V05.
@@ -66,4 +67,3 @@ _The daily summary updates this section automatically. The full history is on th
 - 13/11/2026: Alex Gorcik added Gen AI Shot_01 references for the crane, scientist, blacksmith and shipworker and started a robot arm Photoshop mock-up; no 3D saves or renders, so robot arm previews are still at V05.
 - 12/11/2026: Alex Gorcik set CAM EYE A in the robot arm test file to 1.20 m to match the master (now the agreed eye height for every scene) and added a crane Gen AI reference and Photoshop mock-up; no new robot arm previews since the camera change.
 - 11/11/2026: Alex Gorcik rendered robot arm previews V02 to V05 and pitch film v5, switched the master DELIVER pass to Standard, started AE event space mock-ups and added Gen AI welder references; tracker now covers all of 02. Animation.
-- 10/11/2026: Grand Hall master scene built; first EYE, flat file and preview renders.

@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-03",
+    "summary": "First recorded activity since 26/11: Alex Gorcik re-rendered the sparkler Redshift previs V05, which is now a 501-frame sequence (0000-0500) in place of the 437 frames rendered on 25/11, so the V05 PNG export has been replaced with a longer one. Alex also exported a first After Effects clip for Shot 23 & 24 (Shot_23 & 24_V01.mp4) in the early afternoon and deleted it about two hours later, so there is no Shot 23 & 24 export on the drive now; worth checking with Alex whether that was a bad export to be redone. The robot arm test file was not touched, so its room previews are still at V05. Shot 23 & 24, Shot_03 & 04 and the laser grid are still not on the Shots page, and the laser supplier, sync method and keep-clear areas remain open questions."
+  },
+  {
     "date": "2026-11-26",
     "summary": "Alex Gorcik started a new border test scene for the Grand Hall, Iktva Grand Hall_V01_BORDER_TESTS.c4d, in Event Space/Test (two saves recorded), which follows on from the curved-screen 'permanent false border' footage test of 24/11. Alex also kept working on the laser After Effects project, Laser Grid_V01.aep (four saves recorded). Nothing was rendered or exported and the robot arm test was not touched, so its room previews are still at V05. Worth checking: the border tests, Shot_03 & 04 and the laser grid are still not on the Shots page, and the laser supplier, sync method and keep-clear areas remain open questions."
   },
